@@ -1,0 +1,14 @@
+target/
+.classpath
+.project
+.settings/
+.factorypath
+.metadata/
+*.class
+*.log
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+*.launch
